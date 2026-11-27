@@ -21,4 +21,23 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
+
+  // Entrada sutil de la cita inspiracional al cargar o entrar en pantalla
+  const contenedorCita = document.querySelector(".cita-contenedor");
+
+  if (contenedorCita) {
+    const observador = new IntersectionObserver(
+      (entradas) => {
+        entradas.forEach((entrada) => {
+          if (entrada.isIntersecting) {
+            entrada.target.classList.add("visible");
+            observador.unobserve(entrada.target);
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    observador.observe(contenedorCita);
+  }
 });
