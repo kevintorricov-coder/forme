@@ -67,3 +67,93 @@
         letter-spacing: 0.5px;
     }
 }
+.tarjeta-estilo {
+    width: 100%;
+    max-width: 445px;
+    background: white;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.imagen-estilo {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+}
+
+.imagen-estilo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.contenido-estilo {
+    background-color: white;
+    color: black;
+    padding: 50px;
+    min-height: 330px;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.numero {
+    font-size: 12px;
+    letter-spacing: 4px;
+    display: block;
+    margin-bottom: 25px;
+    opacity: 0.6;
+}
+
+.contenido-estilo h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.contenido-estilo p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.explorar {
+    text-decoration: none;
+    color: inherit;
+    font-size: 12px;
+    letter-spacing: 3px;
+    display: inline-block;
+}
+
+/* Efecto al pasar el cursor */
+.tarjeta-estilo:hover .contenido-estilo,
+.tarjeta-estilo.active .contenido-estilo {
+    background-color: #080808;
+    color: white;
+}
+
+/* Efecto de imagen */
+.tarjeta-estilo:hover img,
+.tarjeta-estilo.active img {
+    transform: scale(1.04);
+}
+
+/* Adaptación para celular */
+@media (max-width: 767px) {
+    .tarjeta-estilo {
+        max-width: 100%;
+    }
+
+    .contenido-estilo {
+        padding: 35px;
+    }
+
+    .contenido-estilo h2 {
+        font-size: 26px;
+    }
+
+    .contenido-estilo p {
+        font-size: 16px;
+    }
+}
