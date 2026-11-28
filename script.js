@@ -19,3 +19,9 @@ const observador = new IntersectionObserver((entradas) => {
 if (textoIntro) {
     observador.observe(textoIntro);
 }
+const tarjeta = document.getElementById("tarjetaEstilo");
+
+tarjeta.addEventListener("click", function (event) {
+    event.preventDefault();
+    tarjeta.classList.toggle("active");
+});
