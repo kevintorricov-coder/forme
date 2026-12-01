@@ -1,8 +1,45 @@
-/* Base inicial del proyecto FORME */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* --- Aquí agrega cada quien sus estilos --- */
+body {
+  background-color: #ffffff;
+  color: #111111;
+  font-family: 'Work Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Estilos de la Primera Foto */
+.intro-section {
+  padding: 80px 24px;
+  display: flex;
+  justify-content: center;
+  background-color: #ffffff;
+}
+
+.intro-container {
+  max-width: 680px;
+  width: 100%;
+}
+
+.intro-title {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(3.5rem, 8vw, 5.5rem);
+  color: #0f0f0f;
+  line-height: 1.1;
+  margin-bottom: 32px;
+  letter-spacing: -0.02em;
+}
+
+.intro-text {
+  font-family: 'Work Sans', sans-serif;
+  font-weight: 400;
+  font-size: 1.125rem; /* 18px */
+  line-height: 1.75;
+  color: #6b6b6b;
+  max-width: 580px;
+}
