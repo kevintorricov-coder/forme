@@ -43,3 +43,93 @@ body {
   color: #6b6b6b;
   max-width: 580px;
 }
+/* Estilos de la Segunda Foto */
+.card-section {
+  padding: 40px 24px;
+  display: flex;
+  justify-content: center;
+  background-color: #f4f4f4; /* Fondo neutro para resaltar la tarjeta */
+}
+
+.style-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: #0b0b0b;
+  overflow: hidden;
+}
+
+.card-image-wrapper {
+  width: 100%;
+  height: 320px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.card-content {
+  padding: 48px 40px 56px 40px;
+  background-color: #0b0b0b;
+  color: #ffffff;
+}
+
+.card-number {
+  display: block;
+  font-family: 'Work Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #666666;
+  letter-spacing: 0.25em;
+  margin-bottom: 24px;
+}
+
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: 2rem; /* 32px */
+  color: #ffffff;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.card-description {
+  font-family: 'Work Sans', sans-serif;
+  font-weight: 400;
+  font-size: 1rem; /* 16px */
+  line-height: 1.7;
+  color: #c4c4c4;
+  margin-bottom: 40px;
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Work Sans', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  transition: opacity 0.3s ease;
+}
+
+.card-link .arrow {
+  font-size: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.card-link:hover {
+  opacity: 0.8;
+}
+
+.card-link:hover .arrow {
+  transform: translateX(5px);
+}
