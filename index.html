@@ -1,11 +1,72 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FORME</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FORME</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,600&family=Montserrat:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="navbar">
+    <div class="navbar__inner">
+      <div class="navbar__brand">
+        <a href="#inicio" class="navbar__logo">FORME</a>
+        <span class="navbar__subtitle">ASESORÍA DE ESTILO PERSONAL</span>
+      </div>
 
+      <button
+        type="button"
+        class="navbar__toggle"
+        id="navToggle"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Navegación principal">
+        <ul class="navbar__list">
+          <li><a href="#inicio" class="navbar__link is-active">INICIO</a></li>
+          <li><a href="#tipo-de-cuerpo" class="navbar__link">TIPO DE CUERPO</a></li>
+          <li><a href="#colorimetria" class="navbar__link">COLORIMETRÍA</a></li>
+          <li><a href="#estilos" class="navbar__link">ESTILOS</a></li>
+        </ul>
+      </nav>
+
+      <a href="#agenda" class="navbar__cta">AGENDA UNA CITA</a>
+    </div>
+  </header>
+
+  <section class="cita-inspiracional" id="cita-inspiracional" aria-label="Cita inspiracional">
+    <div class="cita-contenedor">
+      <blockquote class="cita-texto">
+        "La moda pasa. El estilo permanece."
+      </blockquote>
+      <p class="cita-autor">— COCO CHANEL</p>
+    </div>
+  </section>
+  <!-- Sección: Un método, tres pilares -->
+<section class="nuestros-servicios" id="nuestros-servicios" aria-labelledby="titulo-metodo-pilares">
+  <div class="nuestros-servicios__contenedor">
+    <div class="nuestros-servicios__encabezado">
+      <p class="nuestros-servicios__eyebrow">NUESTROS SERVICIOS</p>
+      <h2 class="nuestros-servicios__titulo" id="titulo-metodo-pilares">Un método,<br />tres pilares.</h2>
+    </div>
+
+    <p class="nuestros-servicios__descripcion">
+      Cada persona tiene una combinación única de cuerpo, color y personalidad. Nuestro método analiza los tres para construir un estilo genuinamente auténtico.
+    </p>
+  </div>
+</section>
+
+  <script src="script.js"></script>
 </body>
 </html>
