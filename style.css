@@ -241,3 +241,72 @@ body {
     letter-spacing: 0.22em;
   }
 }
+/* Sección: Un método, tres pilares */
+.nuestros-servicios {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 64px 36px;
+  color: #141414;
+}
+
+.nuestros-servicios__contenedor {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.nuestros-servicios__eyebrow {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #9e9e9e;
+  margin-bottom: 14px;
+}
+
+.nuestros-servicios__titulo {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.6rem, 5vw, 4.4rem);
+  font-weight: 500;
+  line-height: 1.05;
+  color: #111111;
+}
+
+.nuestros-servicios__descripcion {
+  font-family: "Montserrat", sans-serif;
+  font-size: clamp(1rem, 1.5vw, 1.35rem);
+  font-weight: 300;
+  line-height: 1.55;
+  color: #7c7c7c;
+  max-width: 560px;
+  justify-self: end;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.nuestros-servicios__descripcion.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .nuestros-servicios {
+    padding: 48px 20px;
+  }
+
+  .nuestros-servicios__contenedor {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 20px;
+  }
+
+  .nuestros-servicios__descripcion {
+    justify-self: start;
+    max-width: 100%;
+  }
+}
