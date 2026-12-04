@@ -41,3 +41,24 @@ document.addEventListener("DOMContentLoaded", () => {
     observador.observe(contenedorCita);
   }
 });
+document.addEventListener("DOMContentLoaded", () => {
+  const descripcionServicios = document.querySelector(".nuestros-servicios__descripcion");
+  if (!descripcionServicios) return;
+
+  if ("IntersectionObserver" in window) {
+    const observadorServicios = new IntersectionObserver(
+      (entradas) => {
+        entradas.forEach((entrada) => {
+          if (entrada.isIntersecting) {
+            entrada.target.classList.add("is-visible");
+            observadorServicios.unobserve(entrada.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    observadorServicios.observe(descripcionServicios);
+  } else {
+    descripcionServicios.classList.add("is-visible");
+  }
+});
