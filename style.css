@@ -5,4 +5,59 @@
   box-sizing: border-box;
 }
 
-/* --- Aquí agrega cada quien sus estilos --- */
+
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    font-family: Arial, sans-serif;
+}
+
+/* SECCIÓN CONTACTO */
+.contacto {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #080808;
+    padding: 38px 0 60px 8%;
+}
+
+/* TÍTULO CONTACTO */
+.contacto h2 {
+    color: #777780;
+    font-size: 23px;
+    font-weight: normal;
+    letter-spacing: 9px;
+    margin-bottom: 58px;
+}
+
+/* DATOS DE CONTACTO */
+.datos-contacto p {
+    color: #85838d;
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 40px;
+    letter-spacing: 0.5px;
+}
+
+/* RESPONSIVE PARA CELULARES */
+@media (max-width: 767px) {
+    .contacto {
+        padding: 35px 25px;
+    }
+
+    .contacto h2 {
+        font-size: 18px;
+        letter-spacing: 6px;
+        margin-bottom: 45px;
+    }
+
+    .datos-contacto p {
+        font-size: 23px;
+        margin-bottom: 35px;
+    }
+}
