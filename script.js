@@ -49,3 +49,53 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+document.addEventListener("DOMContentLoaded", () => {
+  const filterTags = document.querySelectorAll(".sec-filter-tag");
+  const resetBtn = document.getElementById("btnResetFilters");
+  const statusText = document.getElementById("filterStatus");
+
+  if (!filterTags.length) return;
+
+  function actualizarEstadoFiltros() {
+    const activeTags = Array.from(filterTags).filter((tag) =>
+      tag.classList.contains("is-active")
+    );
+    const activeValues = activeTags.map((tag) => tag.dataset.filter);
+    const activeLabels = activeTags.map((tag) => tag.textContent.trim());
+
+    if (activeTags.length > 0) {
+      resetBtn.hidden = false;
+      statusText.textContent = `Filtros activos: ${activeLabels.join(" · ")}`;
+    } else {
+      resetBtn.hidden = true;
+      statusText.textContent =
+        "Selecciona una o más etiquetas para adaptar las recomendaciones a tu contexto.";
+    }
+
+    // Opcional: si tus compañeros agregan atributos data-tags a las recomendaciones,
+    // aquí puedes filtrarlas o escuchar este evento personalizado.
+    document.dispatchEvent(
+      new CustomEvent("forme:filtrosActualizados", {
+        detail: { filtros: activeValues }
+      })
+    );
+  }
+
+  filterTags.forEach((tag) => {
+    tag.addEventListener("click", () => {
+      const isSelected = tag.classList.toggle("is-active");
+      tag.setAttribute("aria-pressed", String(isSelected));
+      actualizarEstadoFiltros();
+    });
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      filterTags.forEach((tag) => {
+        tag.classList.remove("is-active");
+        tag.setAttribute("aria-pressed", "false");
+      });
+      actualizarEstadoFiltros();
+    });
+  }
+});
