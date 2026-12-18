@@ -6,3 +6,253 @@
 }
 
 /* --- Aquí agrega cada quien sus estilos --- */
+
+/* BOTÓN DESCUBRE TU TIPO */
+.btn-descubre {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background-color: #000;
+    color: #fff;
+    padding: 25px 50px;
+
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    transition: all 0.3s ease;
+}
+
+/* EFECTO HOVER */
+.btn-descubre:hover {
+    background-color: #333;
+    transform: translateY(-3px);
+}
+
+/* FLECHA */
+.btn-descubre span {
+    transition: transform 0.3s ease;
+}
+
+.btn-descubre:hover span {
+    transform: translateX(5px);
+}
+/* ==========================================================================
+   COMPONENTE: Sección "El proceso" - FORME (Corregido para visibilidad directa)
+   ========================================================================== */
+
+.forme-process-section {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  width: 100%;
+  padding: 100px 24px 80px;
+  box-sizing: border-box;
+  clear: both; /* Evita que elementos flotantes anteriores deformen la parte superior */
+}
+
+.forme-process-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.forme-process-header {
+  max-width: 680px;
+  margin-bottom: 64px;
+  opacity: 1; /* Visible por defecto sin depender de JS */
+  transform: none;
+}
+
+.forme-process-eyebrow {
+  display: block;
+  font-family: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #7a7a7a;
+  margin-bottom: 18px;
+}
+
+.forme-process-title {
+  font-family: 'Playfair Display', 'Didot', 'Times New Roman', Georgia, serif;
+  font-size: clamp(2.1rem, 4.5vw, 3.4rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: #f8f8f8 !important; /* Asegura texto claro por encima de estilos globales */
+  margin: 0;
+}
+
+.forme-process-steps-placeholder {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  min-height: 40px;
+}
+
+@media (max-width: 768px) {
+  .forme-process-section {
+    padding: 72px 20px 60px;
+  }
+
+  .forme-process-header {
+    margin-bottom: 44px;
+  }
+
+  .forme-process-title br {
+    display: none;
+  }
+
+  .forme-process-steps-placeholder {
+    grid-template-columns: 1fr;
+  }
+}
+/* Estilos aislados para la columna de navegación de FORME */
+.footer-nav-col {
+  display: flex;
+  flex-direction: column;
+  /* Nota: El background #050505 suele ir en el <footer> general, 
+     si ya lo tienen definido allí puedes omitir la siguiente línea */
+  background-color: #050505; 
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  padding: 1rem 0;
+}
+
+.footer-nav-title {
+  color: #8c8c8c;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em; /* Espaciado amplio fiel al diseño */
+  text-transform: uppercase;
+  margin: 0 0 1.5rem 0;
+}
+
+.footer-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem; /* Separación vertical exacta entre enlaces */
+}
+
+.footer-nav-link {
+  color: #b8c2cc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 400;
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-block;
+}
+
+/* Interacción UI/UX al pasar el mouse o enfocar con teclado */
+.footer-nav-link:hover,
+.footer-nav-link:focus-visible {
+  color: #ffffff;
+  transform: translateX(4px); /* Sutil desplazamiento hacia la derecha */
+  outline: none;
+}
+
+/* Adaptación para dispositivos móviles */
+@media (max-width: 768px) {
+  .footer-nav-col {
+    margin-bottom: 1.5rem;
+  }
+  
+  .footer-nav-list {
+    gap: 0.9rem;
+  }
+}
+/* Estilos aislados para los filtros secundarios de FORME */
+.sec-filter-wrapper {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #ececec; /* Línea divisoria sutil coherente con las barras */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  max-width: 100%;
+}
+
+.sec-filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.sec-filter-label {
+  color: #8c8c8c;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.22em; /* Mismo tracking que HOMBROS, CINTURA, CADERAS */
+  text-transform: uppercase;
+}
+
+.sec-filter-reset {
+  background: none;
+  border: none;
+  color: #8c8c8c;
+  font-size: 0.75rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s ease;
+}
+
+.sec-filter-reset:hover {
+  color: #111111;
+}
+
+.sec-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.sec-filter-tag {
+  background-color: transparent;
+  color: #333333;
+  border: 1px solid #d4d4d4;
+  border-radius: 999px;
+  padding: 0.45rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.sec-filter-tag:hover {
+  border-color: #111111;
+  color: #111111;
+}
+
+/* Estado interactivo activo al seleccionar */
+.sec-filter-tag.is-active {
+  background-color: #111111;
+  border-color: #111111;
+  color: #ffffff;
+}
+
+.sec-filter-tag:focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 2px;
+}
+
+.sec-filter-status {
+  margin: 0.9rem 0 0 0;
+  font-size: 0.8rem;
+  color: #777777;
+  font-style: italic;
+}
+
+/* Adaptación móvil */
+@media (max-width: 600px) {
+  .sec-filter-tag {
+    padding: 0.4rem 0.85rem;
+    font-size: 0.75rem;
+  }
+}

@@ -3,9 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>FORME</title>
 </head>
 <body>
 
+<a href="descubre-tu-silueta.html" class="btn-descubre">
+    DESCUBRE TU TIPO <span>→</span>
+</a>
+<!-- INICIO: Sección "El proceso" (Historia de Usuario #6) -->
+<section id="seccion-proceso" class="forme-process-section" aria-labelledby="titulo-proceso">
+  <div class="forme-process-container">
+    
+    <!-- Encabezado de la sección -->
+    <header class="forme-process-header">
+      <span class="forme-process-eyebrow">EL PROCESO</span>
+      <h2 id="titulo-proceso" class="forme-process-title">
+        De la consulta<br>al guardarropa ideal.
+      </h2>
+    </header>
+
+    <!-- Contenedor preparado para las etapas del proceso (se aprecian las líneas divisorias en el mockup) -->
+    <div class="forme-process-steps-placeholder">
+      <!-- Aquí se integrarán las columnas de las etapas -->
+    </div>
+
+  </div>
+</section>
+<!-- FIN: Sección "El proceso" -->
+ <a href="descubre-tu-silueta.html" class="btn-descubre">
+    DESCUBRE TU TIPO <span>→</span>
+</a>
+<!-- Tu sección: Columna de Navegación del Footer -->
+<div class="footer-nav-col">
+  <h3 class="footer-nav-title">NAVEGACIÓN</h3>
+  <ul class="footer-nav-list">
+    <li><a href="#inicio" class="footer-nav-link">Inicio</a></li>
+    <li><a href="#tipo-de-cuerpo" class="footer-nav-link">Tipo de Cuerpo</a></li>
+    <li><a href="#colorimetria" class="footer-nav-link">Colorimetría</a></li>
+    <li><a href="#estilos" class="footer-nav-link">Estilos</a></li>
+  </ul>
+</div>
+<!-- Tu sección: Filtros Secundarios (Medida / Talle) -->
+<section class="sec-filter-wrapper" aria-label="Filtros secundarios de recomendación">
+  <div class="sec-filter-header">
+    <span class="sec-filter-label">AFINAR RECOMENDACIÓN</span>
+    <button type="button" class="sec-filter-reset" id="btnResetFilters" hidden>
+      Limpiar
+    </button>
+  </div>
+
+  <div class="sec-filter-group" role="group" aria-label="Etiquetas de medida y talle">
+    <button type="button" class="sec-filter-tag" data-filter="medida-alta" aria-pressed="false">
+      Medida: alta
+    </button>
+    <button type="button" class="sec-filter-tag" data-filter="talle-corto" aria-pressed="false">
+      Talle corto
+    </button>
+    <button type="button" class="sec-filter-tag" data-filter="manga-corta" aria-pressed="false">
+      Manga corta
+    </button>
+    <button type="button" class="sec-filter-tag" data-filter="escote-v" aria-pressed="false">
+      Escote en V
+    </button>
+    <button type="button" class="sec-filter-tag" data-filter="tiro-alto" aria-pressed="false">
+      Tiro alto
+    </button>
+  </div>
+
+  <p class="sec-filter-status" id="filterStatus" aria-live="polite">
+    Selecciona una o más etiquetas para adaptar las recomendaciones a tu contexto.
+  </p>
+</section>
 </body>
 </html>
