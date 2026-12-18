@@ -26,3 +26,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 });
+// Desplazamiento suave (Smooth Scroll) para los enlaces del footer
+document.addEventListener("DOMContentLoaded", () => {
+  const footerLinks = document.querySelectorAll(".footer-nav-link");
+
+  footerLinks.forEach((link) => {
+    link.addEventListener("click", (e) => {
+      const targetId = link.getAttribute("href");
+
+      // Solo intercepta el clic si es un ancla interna (empieza con #)
+      if (targetId && targetId.startsWith("#")) {
+        const targetSection = document.querySelector(targetId);
+
+        if (targetSection) {
+          e.preventDefault();
+          targetSection.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+          });
+        }
+      }
+    });
+  });
+});

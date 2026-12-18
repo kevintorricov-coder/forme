@@ -110,3 +110,59 @@
     grid-template-columns: 1fr;
   }
 }
+/* Estilos aislados para la columna de navegación de FORME */
+.footer-nav-col {
+  display: flex;
+  flex-direction: column;
+  /* Nota: El background #050505 suele ir en el <footer> general, 
+     si ya lo tienen definido allí puedes omitir la siguiente línea */
+  background-color: #050505; 
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  padding: 1rem 0;
+}
+
+.footer-nav-title {
+  color: #8c8c8c;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.22em; /* Espaciado amplio fiel al diseño */
+  text-transform: uppercase;
+  margin: 0 0 1.5rem 0;
+}
+
+.footer-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem; /* Separación vertical exacta entre enlaces */
+}
+
+.footer-nav-link {
+  color: #b8c2cc;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 400;
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-block;
+}
+
+/* Interacción UI/UX al pasar el mouse o enfocar con teclado */
+.footer-nav-link:hover,
+.footer-nav-link:focus-visible {
+  color: #ffffff;
+  transform: translateX(4px); /* Sutil desplazamiento hacia la derecha */
+  outline: none;
+}
+
+/* Adaptación para dispositivos móviles */
+@media (max-width: 768px) {
+  .footer-nav-col {
+    margin-bottom: 1.5rem;
+  }
+  
+  .footer-nav-list {
+    gap: 0.9rem;
+  }
+}
